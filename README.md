@@ -4,12 +4,13 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Experience-10%2B%20yrs%20IT-blue" />
   <img src="https://img.shields.io/badge/Cloud-5%2B%20yrs-orange" />
-  <img src="https://img.shields.io/badge/Currently-Orion%20Innovation-6f42c1" />
+  <img src="https://img.shields.io/badge/Currently-Embitel%20Technologies%20(Volkswagen%20Group)-6f42c1" />
 </p>
 
 ---
 
 ### 🚀 About me
+- 🏢 Currently a DevOps Engineer at **Embitel Technologies**, a Volkswagen Group company
 - 🛠️ DevOps Engineer with **10+ years in IT** and **5+ years on cloud** (Azure, AWS, GCP)
 - ⚙️ I build **CI/CD pipelines**, write **Infrastructure as Code**, and automate everything I touch
 - ☸️ Working with **Kubernetes, Helm and GitOps** (Argo CD) for app delivery
